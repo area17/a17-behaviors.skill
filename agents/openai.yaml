@@ -1,0 +1,4 @@
+interface:
+  display_name: "New A17 Behavior"
+  short_description: "Start a new a17 behavior in an app"
+  default_prompt: "Use $new-a17-behavior to scaffold a named new behavior in this app."
