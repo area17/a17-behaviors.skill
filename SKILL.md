@@ -7,8 +7,10 @@ description: Scaffold a new `@area17/a17-behaviors` behavior inside an existing 
 
 ## Overview
 
-Start the mechanical part of adding a new behavior to an existing app.
-Discover the right behaviors folder first, mirror the app's local conventions, then scaffold the file and update the index.
+This file is the canonical workflow for the skill.
+Use it as the source of truth for rules, sequencing, and scaffold behavior.
+
+Start the mechanical part of adding a new behavior to an existing app. Discover the right behaviors folder first, mirror the app's local conventions, then scaffold the file and update the index.
 
 ## Workflow
 
